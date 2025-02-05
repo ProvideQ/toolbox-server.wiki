@@ -76,7 +76,7 @@ This endpoint makes it possible to compare the problem's bound with its
 actual solution. Note that this is only possible after the problem is
 solved and once the bound of a problem is calculated.
 
-#### Example API Usage
+### Example API Usage
 
 We want to solve a VRP problem. For that we have a textual
 representation of the problem instance in the VRP format.
@@ -141,6 +141,6 @@ take and all problems are solved to completion. We end up with solutions
 for our VRP problem which we can look up via
 `GET /problems/vrp/{problemId}`.
 
-### Python Examples API Usage via Code
+#### Python Examples API Usage via Code
 
 We provide a Python library that makes it easy to interact with the API. This library is available [here](https://github.com/ProvideQ/toolbox-python-api).
