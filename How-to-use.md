@@ -145,3 +145,7 @@ After all 6 TSP problems have been solved, there are no more steps to
 take and all problems are solved to completion. We end up with solutions
 for our VRP problem which we can look up via
 `GET /problems/vrp/{problemId}`.
+
+### Sequence Diagrams
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/6d8a0242-d53a-4492-b608-70a7bb9bc84f)
+![Untitled Diagram drawio-1](https://github.com/user-attachments/assets/d5884bf8-1669-4740-879c-163d3f863500)
