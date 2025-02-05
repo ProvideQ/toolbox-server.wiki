@@ -76,7 +76,7 @@ This endpoint makes it possible to compare the problem's bound with its
 actual solution. Note that this is only possible after the problem is
 solved and once the bound of a problem is calculated.
 
-### Example API Usage
+### API Usage
 
 #### Python Examples API Usage via Code
 
