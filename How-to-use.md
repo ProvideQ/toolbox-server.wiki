@@ -78,6 +78,11 @@ solved and once the bound of a problem is calculated.
 
 ### Example API Usage
 
+#### Python Examples API Usage via Code
+
+We provide a Python library that makes it easy to interact with the API. This library is available [here](https://github.com/ProvideQ/toolbox-python-api).
+
+#### Example API Walkthrough
 We want to solve a VRP problem. For that we have a textual
 representation of the problem instance in the VRP format.
 
@@ -140,7 +145,3 @@ After all 6 TSP problems have been solved, there are no more steps to
 take and all problems are solved to completion. We end up with solutions
 for our VRP problem which we can look up via
 `GET /problems/vrp/{problemId}`.
-
-#### Python Examples API Usage via Code
-
-We provide a Python library that makes it easy to interact with the API. This library is available [here](https://github.com/ProvideQ/toolbox-python-api).
